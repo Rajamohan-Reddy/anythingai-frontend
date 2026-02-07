@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000/api/v1";
+const BASE_URL = "https://anythingai-backend-4qah.onrender.com/api/v1";
 
 export const registerUser = async (data) => {
   const res = await fetch(`${BASE_URL}/auth/register`, {
